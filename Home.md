@@ -1,4 +1,5 @@
 Welcome to the Dottore-Genius-Invokation-TCG-Simulator wiki!
+[Discord](https://discord.gg/XwnB3e8AHh)
 
 ## Documentations
 
