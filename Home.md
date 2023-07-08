@@ -13,6 +13,9 @@ Generally follow autopep8.
 - Use `ParcalCase` for class names.
 - Use `ALL_CAPITAL` for constants or enums.
 - Always type hint any functions/methods you wrote.
+- Commits naming should briefly describe what is done in the commit
+  - e.g. `implements the card Starsigns` or `updates README on changes in root-level api`
+  - don't give empty commits or commits merely stating which files are changed.
 
 ## Contacts
 
