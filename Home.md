@@ -1,10 +1,10 @@
 Welcome to the Dottore-Genius-Invokation-TCG-Simulator wiki!
 
-## Package Documentations
+# Package Documentations
 
 [v0.2.dev0](https://github.com/Jarvis-Yu/Dottore-Genius-Invokation-TCG-Simulator/wiki/v0.2.dev0-Documentation)
 
-## Code Style
+# Code Style
 
 Generally follow autopep8.
 
@@ -17,6 +17,6 @@ Generally follow autopep8.
   - e.g. `implements the card Starsigns` or `updates README on changes in root-level api`
   - don't give empty commits or commits merely stating which files are changed.
 
-## Contacts
+# Contacts
 
 [Discord Server](https://discord.gg/XwnB3e8AHh)
