@@ -10,7 +10,7 @@ Generally follow autopep8.
 
 - Line length limit is 100.
 - Use `snake_case` for methods, functions or variables.
-- Use `ParcalCase` for class names.
+- Use `PascalCase` for class names.
 - Use `ALL_CAPITAL` for constants or enums.
 - Always type hint any functions/methods you wrote.
 - Commits naming should briefly describe what is done in the commit
