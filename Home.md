@@ -2,7 +2,7 @@ Welcome to the Dottore-Genius-Invokation-TCG-Simulator wiki!
 
 # Package Documentations
 
-[v0.2.dev0](https://github.com/Jarvis-Yu/Dottore-Genius-Invokation-TCG-Simulator/wiki/v0.2.dev0-Documentation)
+[v0.2.dev1](https://github.com/Jarvis-Yu/Dottore-Genius-Invokation-TCG-Simulator/wiki/v0.2.dev1-Documentation)
 
 # Code Style
 
