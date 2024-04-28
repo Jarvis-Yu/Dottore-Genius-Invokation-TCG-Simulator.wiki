@@ -1,0 +1,2 @@
+- **Discord server**: https://discord.gg/arammB6BEY
+- **QQ Group**: 794275160
